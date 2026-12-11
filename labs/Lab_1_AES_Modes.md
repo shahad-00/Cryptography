@@ -1,4 +1,4 @@
-# Lab 3: AES Encryption Modes Using OpenSSL
+# Lab 1: AES Encryption Modes Using OpenSSL
 
 ## Objectives
 
